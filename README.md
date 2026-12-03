@@ -1,4 +1,4 @@
-# Project PPL - Kelompok 1
+# Project PPL - Kelompok 3
 
 Repository pengembangan aplikasi UMKM
 untuk proyek mata kuliah Rekayasa Perangkat Lunak.
