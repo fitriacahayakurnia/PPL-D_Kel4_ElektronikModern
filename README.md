@@ -6,7 +6,7 @@ untuk proyek mata kuliah Rekayasa Perangkat Lunak.
 ## Deskripsi
 
 Project ini dikembangkan menggunakan metode Agile/Scrum
-dan dikelola menggunakan GitHub, dan Discord/Slack.
+dan dikelola menggunakan GitHub dan Discord.
 
 ## Anggota Kelompok
 
