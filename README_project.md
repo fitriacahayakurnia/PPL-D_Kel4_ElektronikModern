@@ -20,8 +20,8 @@ Ikuti urutan perintah ini di terminal Anda:
 
 ### 1. Ambil Project
 ```bash
-git clone https://github.com/muhammadainulfuady/elektronik-modern.git
-cd elektronik-modern
+git clone https://github.com/fitriacahayakurnia/PPL-D_Kel4_ElektronikModern.git
+cd PPL-D_Kel4_ElektronikModern
 ```
 
 ### 2. Install Library & Setup File
@@ -63,9 +63,10 @@ Buka browser: **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
-| 🛍️ **Customer** | `fuady@gmail.com` | `password` |
-| 💼 **Admin** | `angga@gmail.com` | `password` |
-| 👑 **Owner** | `joni@gmail.com` | `password` |
+| 🛍️ **Customer** | `customer@gmail.com` | `customer` |
+| 💼 **Admin** | `farhan@gmail.com` | `farhan1234` | 
+| 💼 **Admin** | `admin@gmail.com` | `admin1234` | 
+| 👑 **Owner** | `owner@gmail.com` | `owner1234` |
 
 ---
 
