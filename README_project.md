@@ -1,9 +1,14 @@
 # 🛒 Elektronik Modern
 **E-Commerce Elektronik - Laravel 13 & Tailwind CSS 4**
 
-Proyek ini adalah platform toko online elektronik yang mendukung fitur multi-role (Admin, Owner, Customer) dan integrasi alamat real-time se-Indonesia.
-
 ---
+## Anggota Kelompok
+
+1. 240411100233_Muhammad Farhan
+2. 240411100192_Fitria Cahaya Kurnia
+3. 240411100221_Moh Sulton Muqsith
+4. 240411100234_Joni Kumar Meghwar
+5. 210411100167_M.Bihar Siddiq
 
 ## 🛠️ Persiapan Awal
 Sebelum memulai, pastikan laptop Anda sudah terinstall:
